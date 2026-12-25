@@ -1,0 +1,5 @@
+homepage: https://deckflag.com
+documentation: https://deckflag.com/docs/google-tag-manager
+versions:
+  - sha: 38daf4dcc2156745fe6bd13850bf674db9507891
+    changeNotes: Initial release.
